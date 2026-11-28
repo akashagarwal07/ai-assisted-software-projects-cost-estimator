@@ -1,0 +1,15 @@
+# Data and trained models are not published (see data/README.md)
+data/raw/
+data/processed/
+outputs/
+app/models/
+*.joblib
+*.zip
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
