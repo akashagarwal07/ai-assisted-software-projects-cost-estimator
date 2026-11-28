@@ -70,4 +70,4 @@ The proprietary GenAI project data and the models trained on it are **not** incl
 
 ## Citation
 
-> <Author name(s)>, "Cost Estimation for Software Projects that Utilize AI and ML Tools Across the Entire Life Cycle," B.Tech Project Report, Department of Computer Science and Engineering, <University>, <Month Year>.
+> Akash Agarwal, "Cost Estimation for Software Projects that Utilize AI and ML Tools Across the Entire Life Cycle," B.Tech Project Report, Department of Computer Science and Engineering, Shiv Nadar University, Nov, 2026.
